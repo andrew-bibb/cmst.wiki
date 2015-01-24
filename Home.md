@@ -14,4 +14,5 @@ Becasue of that I've been looking for a lighter alternative, and have settled on
 
 The tray icon is very simple, a series of vertical bars, hollow or solid, which indicate the overall connection state of the system as reported by Connman.  The bars are also color coded, but the primary indicator is the hollow/solid pattern.  Our modification will allow a mouse click on the tray icon which will then open up the main CMST GUI.      
 
+Blueplate requires a Freedesktop.org compliant system tray which uses XEmbed.  I've tested this on XFCE and Tint2 and it seems to have the same problems that QT does (ie: no icon), but without the work arounds I've put into CMST.  If you are on one of those systems this probably won't work for you. 
 
