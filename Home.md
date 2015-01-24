@@ -1,4 +1,4 @@
-# Welcome to the CMST wiki!
+# Welcome to the CMST Wiki!
 
 ## Announcements
 * 2015.01.11 - String Freeze  
