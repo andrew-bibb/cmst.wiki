@@ -13,6 +13,7 @@ The CMST system tray icon is a QT class, and as such when the program is minimiz
 Because of that I've been looking for a lighter alternative, and have settled on the modular **Blueplate** system tray client from TrilbyWhite.  We've forked the Blueplate project and have created a connman/cmst module on my page here.  Blueplate is exceedingly light on resources and is a pure C program with minimal external dependencies.  Our connman/cmst module has not yet been accepted for inclusion in the official Blueplate project, so if you wish to try it out you'll need to get it from here.  We've got 2 branches going, you need the **cmst** branch. To build type "make", then as root "make install".  To run the program: `blueplate connman`
 
 The tray icon is very simple, a series of vertical bars, hollow or solid, which indicate the overall connection state of the system as reported by Connman.  The bars are also color coded, but the primary indicator is the hollow/solid pattern.  The more soild bars that appear the higher the connection state:
+* 2 hollow = unable to get the connection state from Connman
 * 0 solid = offline
 * 1 solid = idle
 * 2 solid = ready
