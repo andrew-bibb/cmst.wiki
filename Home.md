@@ -14,10 +14,10 @@ Because of that I've been looking for a lighter alternative, and have settled on
 
 The tray icon is very simple, a series of vertical bars, hollow or solid, which indicate the overall connection state of the system as reported by Connman.  The bars are also color coded, but the primary indicator is the hollow/solid pattern.  The more soild bars that appear the higher the connection state:
 * 2 hollow = unable to get the connection state from Connman
-* 0 solid = offline
-* 1 solid = idle
-* 2 solid = ready
-* 3 solid = online
+* 0 solid (3 hollow) = offline
+* 1 solid (2 hollow) = idle
+* 2 solid (1 hollow) = ready
+* 3 solid (0 hollow) = online
 
 Our modification will allow limited interaction withthe tray icon.  A left click on the icon will open up the main CMST GUI, a click with any other mouse button will close the Blueplate client.      
 
