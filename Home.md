@@ -1,7 +1,7 @@
 # Welcome to the CMST Wiki!
 
 ## Announcements
-* 2015.03.01 - New Release
+* 2015.03.01 - New Release   
 There is a new release dated today with the Chinese translation and additions to the preferences tab in the dialog.  The Devel branch is being merged into master and the string freeze has been removed.  Both branches will be kept (devel will be needed in the future), but work will now resume in the master branch. 
 
 * 2015.01.24 - Devel Branch  
