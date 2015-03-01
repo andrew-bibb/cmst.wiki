@@ -6,4 +6,4 @@ CMST provides a root helper that will allow you to create, edit and save provisi
 
 Provisioning files can contain a tremendous amount of information and settings. The first three buttons across the top will assist in creating any of the main sections of the file.  These buttons are for very advanced users who know and understand the layout of a provisioning file.    
 
-Very likely not one of them is actually needed for Eduroam.  Rather go to the last button, Templates, and select one of the templates to seed the dialog with.  Once you've seeded the editor box make what changes you need and then save        
+Not one of them is actually needed for Eduroam.  Rather go to the last button, **Templates**, and select one of the templates to seed the dialog with.  The dialog is shown with Eduroam(long) selected.  Once you've seeded the editor box make what changes you need and then save        
