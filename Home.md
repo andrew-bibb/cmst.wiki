@@ -1,11 +1,12 @@
 # Welcome to the CMST Wiki!
 
 ## Announcements
+* 2015.03.01 - New Release
+There is a new release dated today with the Chinese translation and additions to the preferences tab in the dialog.  The Devel branch is being merged into master and the string freeze has been removed.  Both branches will be kept (devel will be needed in the future), but work will now resume in the master branch. 
+
 * 2015.01.24 - Devel Branch  
 As of this date we are maintaining two branches.  The **master** branch will contain features for the next release.  The **devel** branch will contain features being worked on for the following release if the **master** branch is in a string freeze.
 
-* 2015.01.11 - String Freeze  
-As of this date we have frozen user visible strings to allow our translators to do their thing.  Currently we have translators working on: Russian, Chinese, and German. Next formal release will be when the translations are complete, although you can always grab the current from GitHub.
 
 ## Blueplate Tray Icon
 The CMST system tray icon is a QT class, and as such when the program is minimized to the system tray the entire program is actually still running, just minimized.  This provides features like the notification balloons (if enabled) and popup menus, but does come with a price.  The entire CMST program is running in memory and taking its share of your CPU.
