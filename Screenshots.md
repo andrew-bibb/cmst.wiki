@@ -1,4 +1,4 @@
-###Status Tab
+### Status Tab
 This is main control to enable and disable Connman Technologies.
 
 ![](https://cloud.githubusercontent.com/assets/6935544/6433029/c8f5428a-c032-11e4-8959-b7c2560d4c03.png)
@@ -7,3 +7,8 @@ This is main control to enable and disable Connman Technologies.
 This tab reports details about each service.  Connman will automatically provision services, but if you wish to tweak any of the settings determined by Connman the **Configuration** button in the lower right will open up dialogs to assist in that.
 
 ![](https://cloud.githubusercontent.com/assets/6935544/6433032/c90476f6-c032-11e4-9f07-897a075ddc25.png)
+
+### Wireless Tab
+Used to connect or disconnect from a WiFi service.  If you connect to a protected access point additional dialogs will popup requesting information from you, typically a passphrase.
+
+![](https://cloud.githubusercontent.com/assets/6935544/6433031/c901205a-c032-11e4-9caf-af1d2176d9fc.png)
