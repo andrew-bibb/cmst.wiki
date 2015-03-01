@@ -12,3 +12,8 @@ This tab reports details about each service.  Connman will automatically provisi
 Used to connect or disconnect from a WiFi service.  If you connect to a protected access point additional dialogs will popup requesting information from you, typically a passphrase.
 
 ![](https://cloud.githubusercontent.com/assets/6935544/6433031/c901205a-c032-11e4-9caf-af1d2176d9fc.png)
+
+### Preferences Tab
+Used to configure certain aspects of the GUI.  The settings in the right hand column may all be set or unset from command line switches.
+
+![](https://cloud.githubusercontent.com/assets/6935544/6433030/c8fa64c2-c032-11e4-939d-b02928e253a4.png)
