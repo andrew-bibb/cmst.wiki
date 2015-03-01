@@ -1,5 +1,5 @@
 ### Status Tab
-This is main control to enable and disable Connman technologies.  The checkbox in the upper right corner 
+This is main control to enable and disable Connman technologies.  The checkbox in the upper right corner **All Devices Off** will turn power off to all network devices, commonly known as Airplane Mode.
 
 ![](https://cloud.githubusercontent.com/assets/6935544/6433029/c8f5428a-c032-11e4-8959-b7c2560d4c03.png)
 
