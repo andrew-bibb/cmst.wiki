@@ -8,4 +8,4 @@ The main box is a traditional but simple text editor.  This editor will accept c
 
 Provisioning files can contain a tremendous amount of information and settings. The first three menu entries across the top will assist in creating any of the main sections of the file.  These items are for very advanced users who know and understand the layout of a provisioning file.  Where possible the selections from these menu entires have validation checks.      
 
-Not one of them is actually needed for Eduroam.  Rather go to the last entry, **Templates**, and select one of the templates to seed the dialog with.  The dialog is shown with Eduroam (long) selected.  Once you've seeded the editor box make what changes you need and then save        
+Not one of them is actually needed for Eduroam.  Rather go to the last entry, **Templates**, and select one of the templates to seed the dialog with.  The dialog is shown with Eduroam (long) template selected.  Once you've seeded the editor box make what changes you need and then save        
