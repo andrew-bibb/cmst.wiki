@@ -12,4 +12,4 @@ The tray icon is very simple, a series of vertical bars, hollow or solid, which 
 
 Our modification will allow limited user interaction with the tray icon.  A left click on the icon will open up the main CMST GUI, a click with any other mouse button will close the Blueplate client.      
 
-Blueplate requires a Freedesktop.org compliant system tray which uses XEmbed.  I've tested this on XFCE and Tint2 and it seems to have the same problems that QT does (ie: no icon), but without the work arounds I've put into CMST.  If you are on one of those systems this probably won't work for you. 
+Blueplate requires a Freedesktop.org compliant system tray which uses XEmbed.  I've tested this on XFCE and MATE and it seems to have the same problems that QT does (ie: no icon), but without the work arounds I've put into CMST.  If you are on one of those systems this probably won't work for you.  It has been tested and works with the i3 system tray and with TINT2. 
