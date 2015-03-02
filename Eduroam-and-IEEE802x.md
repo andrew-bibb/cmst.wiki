@@ -4,7 +4,7 @@ CMST provides a root helper that will allow you to create, edit and save provisi
 
 ![](https://cloud.githubusercontent.com/assets/6935544/6433366/24da14a6-c03b-11e4-9e9b-6b0e86ed0324.png)
 
-The main box is a traditional but simple text editor.  This editor will accept cut and paste entries, and you may type anyting here. 
+The main box is a traditional but simple text editor.  This editor will accept cut and paste entries, and you may type anything here. 
 
 Provisioning files can contain a tremendous amount of information and settings. The first three menu entries across the top will assist in creating any of the main sections of the file.  These items are for very advanced users who know and understand the layout of a provisioning file.  Where possible the selections from these menu entires have validation checks.      
 
