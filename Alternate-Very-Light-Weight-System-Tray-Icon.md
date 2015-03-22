@@ -10,6 +10,6 @@ The tray icon is very simple, a series of vertical bars, hollow or solid, which 
 * 2 solid (1 hollow) = ready
 * 3 solid (0 hollow) = online
 
-Our modification will allow limited user interaction with the tray icon.  A left click on the icon will open up the main CMST GUI, the Blueplate client can be shutdown with a Ctrl+left click on the icon.      
+Our modification will allow limited user interaction with the tray icon.  A left click on the icon will open up the main CMST GUI.  The Blueplate client can be shutdown with a Ctrl+left click on the icon.  A right click on the icon will toggle the OfflineMode (Airplane mode) property on and off. When OfflineMode is engaged power will be cut to all network devices in the computer.  If there is a notification daemon running on your computer toggling OfflineMode will display a notification popup.        
 
 Blueplate requires a Freedesktop.org compliant system tray which uses XEmbed.  I've tested this on XFCE and MATE and it seems to have the same problems that QT does (ie: no icon), but without the work arounds I've put into CMST.  If you are on one of those systems this probably won't work for you.  It has been tested and works with the i3 system tray and with TINT2. 
