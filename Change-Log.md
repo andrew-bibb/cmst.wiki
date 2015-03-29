@@ -1,6 +1,3 @@
-
-## Change Log
-  
 **In Progress**
 
 - Browser selections in Agent dialog improved and added xdg-open option (by Yaohan Chen).
