@@ -79,7 +79,7 @@
 - Finished the internal rework to catch and process dbus signals.
 
   
-**2014.06.22 **
+**2014.06.22**
 
 - Check to make sure only a single instance of the program can be run.
 - Shipped with a .desktop file and icon.
