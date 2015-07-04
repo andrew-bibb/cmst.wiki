@@ -30,7 +30,7 @@ If the **-i (--icon-theme)** command line switch or the **preferences** settings
 
 1. Freedesktop.org Name
 
-1. Resource location as specified in cmst.icon
+1. Resource location as specified in the  `cmst.icon` file.
 
 1. Hard Coded internal icon
 
