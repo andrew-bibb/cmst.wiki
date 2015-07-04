@@ -12,7 +12,7 @@ Note that theme names are case sensitive, and Awoken requires a capital A.
 ### Icons Not Part Of The Freedesktop.org Icon Name Specification
 QT provides very good theme icon selection with an integral fallback mechanism.  In order to use the icon selection one must know the name of the icon you want in the theme.  This is not a problem with the official named icons, but is if you want to use non-standard icons which likely have different names from theme to theme. A good example for this program are WiFi signal strength icons which exist in most themes, but which are not part of the Freedesktop.org specification.
 
-To work around this we provide an icon definition file located in the user's home directory.  This file is meant to be edited and by using it a user can change any icon displayed in the program.  The file is heavily commented describing the layout and what each entry means.  
+To work around this we provide an icon definition file located in the user's home directory.  This file is meant to be edited and by doing so you may change any icon displayed in the program.  The file is heavily commented describing the layout and what each entry means.  
 
 The icon definition file ships with definitions for the _gnome_ and _oxygen_ themes plus derivatives of each.  If you are using a theme and the icon you want has a different name simply add it to the list (comma separated) for the theme icons in the icon definition file.  The icon definition file is located in
 
