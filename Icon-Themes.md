@@ -26,12 +26,12 @@ If the **-i (--icon-theme)** command line switch or **preferences** setting is n
 
 If the **-i (--icon-theme)** command line switch or the **preferences** settings are used then icons are searched in the following order until one is found:
 
-1. Theme Name (match will only occur if a theme name is provided and if it can be found in the current theme.)
+1. Theme Name (match will only occur if a theme name is provided and if it can be found in the current theme).
 
-1. Freedesktop.org Name
+1. Freedesktop.org name.
 
 1. Resource location as specified in the  `cmst.icon` file.
 
-1. Hard Coded internal icon
+1. Hard coded internal (_Awoken_) icon.
 
 It is not required that all entries shown above be present for each icon.  For instance we do not supply theme names for icons that have a Freedesktop.org name.  There is nothing stopping you from doing so, but as shipped we have structured the file to prefer the official Freedesktop.org name over a theme name.  
