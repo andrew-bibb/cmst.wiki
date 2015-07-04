@@ -1,0 +1,37 @@
+CMST uses icons from the _Awoken_ theme for default icons.  It is also possible to use icons from an installed icon theme instead.  Even if there is no icon theme manager installed on your computer it is still possible to specify an icon theme.  This theme will be used provided it is present on your system.
+
+### Select an Icon Theme
+To select an icon theme you may either supply the **-i (--icon-theme)** option on the command line, or place a check the **Icon Theme** check box in the **Preferences** tab.  If you have an icon theme manager on your system and you have used it to define a system wide icon theme that is all you need to do.  
+
+If you don't have an icon theme manager or for some reason you don't want to use your system wide theme icons in this program then you need to supply a theme name after the option in the command line, or in the text box in the **Preferences** tab.  As an example, if you wish to use the Awoken theme you would start CMST this way: 
+
+    cmst -i Awoken  
+
+Note that theme names are case sensitive, and Awoken requires a capital A.
+
+### Icons Not Part Of The Freedesktop.org Icon Name Specification
+QT provides very good theme icon selection with an integral fallback mechanism.  In order to use the icon selection one must know the name of the theme icon you want.  This is not a problem with the official named icons, but is if you want to use non-standard icons from a theme since the name of any icon not part of the official Freedesktop.org specification is up to the theme author. A good example of are WiFi signal strength icons which exist in most themes, but which are not part of the Freedesktop.org specification.
+
+To work around this we provide an icon definition file located in the user's home directory.  This file is meant to be edited and by using it a user can change any icon displayed in the program.  The file is heavily commented describing the layout and what each entry means.  
+
+The icon definition file ships with definitions for the _gnome_ and _oxygen_ themes plus derivatives of each.  The icon definition file is located in
+
+    ~./config/cmst/cmst.icon
+
+If this file becomes corrupted by editing or by other means is can be regenerated simply by deleting it, then stopping and starting CMST.
+ 
+### Icon Selection
+Icon selections at runtime are as follows:
+If the **-i (--icon-theme)** command line switch or **preferences** setting is not used then the resource name (hard coded _Awoken_ icon) specified in the cmst.icon file will be used if it can be found.  If it cannot be found the icon actually hard coded in will be used.  This means that the user can specify a different resource in their own file, and if the resource exists it will be used.  
+
+If the **-i (--icon-theme)** command line switch or the **preferences** settings are used then icons are searched in the following order until one is found:
+
+1. Theme Name (match will only occur if a theme name is provided and if it can be found in the current theme.
+
+1. Freedesktop.org Name
+
+1. Resource location as specified in cmst.icon
+
+1. Hard Coded internal icon
+
+It is not required that all entries shown above be present for each icon.  For instance we do not supply theme names for icons that have a Freedesktop.org name.  There is nothing stopping you from doing so, but as shipped we have structured the file to prefer the official Freedesktop.org name over a theme name.  
