@@ -16,7 +16,7 @@ To work around this we provide an icon definition file located in the user's hom
 
 The icon definition file ships with definitions for the _gnome_ and _oxygen_ themes plus derivatives of each.  If you are using a theme and the icon you want has a different name simply add it to the list (comma separated) for the theme icons in the icon definition file.  The icon definition file is located in
 
-    ~./config/cmst/cmst.icon
+    ~/.config/cmst/cmst.icon
 
 If this file becomes corrupted by editing or by other means is can be regenerated simply by deleting it, then stopping and starting CMST.
  
