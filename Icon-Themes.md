@@ -26,7 +26,7 @@ If the **-i (--icon-theme)** command line switch or **preferences** setting is n
 
 If the **-i (--icon-theme)** command line switch or the **preferences** settings are used then icons are searched in the following order until one is found:
 
-1. Theme Name (match will only occur if a theme name is provided and if it can be found in the current theme).
+1. Theme name for the icon  (match will only occur if a theme name is provided and if it can be found in the current theme).
 
 1. Freedesktop.org name.
 
