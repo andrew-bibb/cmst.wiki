@@ -10,11 +10,11 @@ If you don't have an icon theme manager or for some reason you don't want to use
 Note that theme names are case sensitive, and Awoken requires a capital A.
 
 ### Icons Not Part Of The Freedesktop.org Icon Name Specification
-QT provides very good theme icon selection with an integral fallback mechanism.  In order to use the icon selection one must know the name of the icon you want in the theme.  This is not a problem with the official named icons, but is if you want to use non-standard icons from a theme since the name of any icon not part of the official Freedesktop.org specification is up to the theme author. A good example for this program are WiFi signal strength icons which exist in most themes, but which are not part of the Freedesktop.org specification.
+QT provides very good theme icon selection with an integral fallback mechanism.  In order to use the icon selection one must know the name of the icon you want in the theme.  This is not a problem with the official named icons, but is if you want to use non-standard icons which likely have different names from theme to theme. A good example for this program are WiFi signal strength icons which exist in most themes, but which are not part of the Freedesktop.org specification.
 
 To work around this we provide an icon definition file located in the user's home directory.  This file is meant to be edited and by using it a user can change any icon displayed in the program.  The file is heavily commented describing the layout and what each entry means.  
 
-The icon definition file ships with definitions for the _gnome_ and _oxygen_ themes plus derivatives of each.  The icon definition file is located in
+The icon definition file ships with definitions for the _gnome_ and _oxygen_ themes plus derivatives of each.  If you are using a theme and the icon you want has a different name simply add it to the list (comma separated) for the theme icons in the icon definition file.  The icon definition file is located in
 
     ~./config/cmst/cmst.icon
 
@@ -22,7 +22,7 @@ If this file becomes corrupted by editing or by other means is can be regenerate
  
 ### Icon Selection
 Icon selections at runtime are as follows:
-If the **-i (--icon-theme)** command line switch or **preferences** setting is not used then the resource name (hard coded _Awoken_ icon) specified in the cmst.icon file will be used if it can be found.  If it cannot be found the icon actually hard coded in will be used.  This means that the user can specify a different resource in their own file, and if the resource exists it will be used.  
+If the **-i (--icon-theme)** command line switch or **preferences** setting is not used then the resource name (hard coded _Awoken_ icon) specified in the `cmst.icon` file will be used if it can be found.  If it cannot be found the icon actually hard coded in will be used.  This means that the user can specify a different resource in their own file, and if the resource exists it will be used.  
 
 If the **-i (--icon-theme)** command line switch or the **preferences** settings are used then icons are searched in the following order until one is found:
 
