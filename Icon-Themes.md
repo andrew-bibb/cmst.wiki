@@ -32,6 +32,6 @@ If the **-i (--icon-theme)** command line switch or the **preferences** settings
 
 1. Resource location as specified in the  `cmst.icon` file.
 
-1. Hard coded internal (_Awoken_) icon.
+1. Hard coded internal (Awoken) icon.
 
 It is not required that all entries shown above be present for each icon.  For instance we do not supply theme names for icons that have a Freedesktop.org name.  There is nothing stopping you from doing so, but as shipped we have structured the file to prefer the official Freedesktop.org name over a theme name.  
