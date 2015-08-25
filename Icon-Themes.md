@@ -3,11 +3,11 @@ CMST uses icons from the _Awoken_ theme for default icons.  It is also possible 
 ### Select an Icon Theme
 To select an icon theme you may either supply the **-i (--icon-theme)** option on the command line, or place a check the **Icon Theme** check box in the **Preferences** tab.  If you have an icon theme manager on your system and you have used it to define a system wide icon theme that is all you need to do.  
 
-If you don't have an icon theme manager or for some reason you don't want to use your system wide theme icons in this program then you need to supply a theme name after the option in the command line, or in the text box in the **Preferences** tab.  As an example, if you wish to use the Awoken theme you would start CMST this way: 
+If you don't have an icon theme manager or for some reason you don't want to use your system wide theme icons in this program then you need to supply a theme name after the option in the command line, or in the text box in the **Preferences** tab.  As an example, if you wish to use the Adwaita theme you would start CMST this way: 
 
-    cmst -i Awoken  
+    cmst -i Adwaita  
 
-Note that theme names are case sensitive, and Awoken requires a capital A.
+Note that theme names are case sensitive, and Adwaita requires a capital A.
 
 ### Icons Not Part Of The Freedesktop.org Icon Name Specification
 QT provides very good theme icon selection with an integral fallback mechanism.  In order to use the icon selection one must know the name of the icon you want in the theme.  This is not a problem with the official named icons, but is if you want to use non-standard icons which likely have different names from theme to theme. A good example for this program are WiFi signal strength icons which exist in most themes, but which are not part of the Freedesktop.org specification.
