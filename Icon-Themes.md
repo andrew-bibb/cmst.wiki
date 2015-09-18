@@ -1,3 +1,5 @@
+This page describes how to set, define and change icons and images used internally to the program. If you wish to know how to change the Application icon (window bar and desktop files)  please refer to [this page.](https://github.com/andrew-bibb/cmst/wiki/Application-Icon)
+
 CMST uses icons from the _Awoken_ theme for default icons.  It is also possible to use icons from an installed icon theme instead.  Even if there is no icon theme manager installed on your computer it is still possible to specify an icon theme.  This theme will be used provided it is present on your system.
 
 ### Select an Icon Theme
