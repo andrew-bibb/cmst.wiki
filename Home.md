@@ -1,6 +1,9 @@
 # Welcome to the CMST Wiki!
 
 ## Announcements
+* 2015.10.03 - October Release    
+Mostly interface changes including the icon manager which will allow anyone to set any of the icons used in the program to custom values.  A new application icon (by Progandy), minimize to tray when ESC is pressed (by kriesoff, browser selections in Agent dialog improved and added xdg-open option (by Yaohan Chen).  
+
 * 2015.03.01 - New Release   
 There is a new release dated today with the Chinese translation and additions to the preferences tab in the dialog.  The Devel branch is being merged into master and the string freeze has been removed.  Both branches will be kept (devel will be needed in the future), but work will now resume in the master branch. 
 
