@@ -18,4 +18,4 @@ Used to connect or disconnect from a WiFi service.  If you connect to a protecte
 ### Preferences Tab
 Used to configure certain aspects of the GUI.  The settings in the **Start Options** box may also be set or unset from command line switches.
 
-![](https://cloud.githubusercontent.com/assets/6935544/6433030/c8fa64c2-c032-11e4-939d-b02928e253a4.png)
+![](https://cloud.githubusercontent.com/assets/6935544/10594662/5a4e4a9e-769d-11e5-87b7-a6238acd3983.png)
