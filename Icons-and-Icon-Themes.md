@@ -7,7 +7,9 @@ CMST uses icons from the _Awoken_ theme for default icons.  It is also possible 
 
 The icons contained in the _Awoken_ icon set are meant to be colorized.  The base icons are typically grayscale with a select few already colored.  Left as gray they can be hard to see against certain backgrounds.  In the preferences tab there is a text box to allow you to enter a color value (#RGB) to colorize the icons.  
 
-Immediately to the right is a control button which will open up a color selection dialog.  In the dialog is a button called "Pick Screen Color".  Using this you may select any pixel currently displayed on your desktop, you are not limited to picking colors just in the dialog. This makes it easy to select a color prominent in your desktop wallpaper to make CMST fit in better with your desktop.      
+Immediately to the right is a control button which will open up a color selection dialog.  In the dialog is a button called "Pick Screen Color".  Using this you may select any pixel currently displayed on your desktop, you are not limited to picking colors just in the dialog. This makes it easy to select a color prominent in your desktop wallpaper to make CMST fit in better with your desktop.
+
+It is possible to individually override the selected color using the icon definition file (see below).  To do that supply a color number in the format RRGGBB as the value on the colorize = line.  By way of example in the default file the color for the "Whats This" button is overwritten to be a shade of blue.        
 
 ### Select an Icon Theme
 To select an icon theme you may either supply the **-i (--icon-theme)** option on the command line, or place a check the **Icon Theme** check box in the **Preferences** tab.  If you have an icon theme manager on your system and you have used it to define a system wide icon theme that is all you need to do.  
