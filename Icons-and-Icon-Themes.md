@@ -3,7 +3,6 @@ This page describes how to set, define and change icons and images used internal
 CMST uses icons from the _Awoken_ theme for default icons.  It is also possible to use icons from an installed icon theme instead.  Even if there is no icon theme manager installed on your computer it is still possible to specify an icon theme.  This theme will be used provided it is present on your system.
 
 ### Colorizing Internal Icons
-**NOTE - The colorizing icons feature is not in the last official release (2015.10.03).  The code is currently in Git and will be included in the next release**
 
 The icons contained in the _Awoken_ icon set are meant to be colorized.  The base icons are typically grayscale with a select few already colored.  Left as gray they can be hard to see against certain backgrounds.  In the preferences tab there is a line edit box to allow you to enter a color value (#RRGGBB) to colorize the icons.  
 
