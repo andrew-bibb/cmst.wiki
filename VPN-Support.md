@@ -55,9 +55,9 @@ With the import you will still be prompted for and must provide answers to the *
 The examples below are from working provisioning files.  They are provisioning a provider known as VPNBook.  This is a free provider which we used for testing purposes.  We make no recommendation or endorsement of their product or service.  If you do choose to use it make sure that you properly consider the possible security implications of it being a free service with a server located in northern Virginia.  Since it is a free service the passwords are changed frequently and it is likely that the passwords shown below are no longer current.
 
 ### PPTP Connection
-PPTP is known to be insecure, but is still widely used.  There is a lot of information available in the internet describing why it is not secure and if it is used the limit of what it should be used for.
+PPTP is known to be insecure, but is still widely used.  There is a lot of information available in the internet describing why it is not secure and if it is used the limit of what it should be used for.  If you plan to use PPTP please research some of these issues so that you have a proper understanding of the possible security holes.
 
-Connman and CMST will manage the connection, but you still need the programs installed to actually make the connection.  In Arch Linux you will need two packages: `ppp pptpclient`.  Other distributions will need the appropriate packages.  Once the packages are installed Connman will manage and configure the connection based on the entries in the provisioning file.  
+Connman and CMST will manage the connection, but you still need the programs installed to actually make the connection.  In Arch Linux you will need two packages: `ppp` and `pptpclient`.  Other distributions will need the appropriate packages.  Once the packages are installed Connman will manage and configure the connection based on the entries in the provisioning file.  
 
     [provider_pptp]
     Name = VPNBook test connection using pptp
