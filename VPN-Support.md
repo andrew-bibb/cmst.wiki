@@ -51,3 +51,17 @@ All the keys and certificates contained in the file will be extracted and saved,
 
 With the import you will still be prompted for and must provide answers to the **Name, Host, Domain** and **Network** questions as described above, but when the import is complete you should have a provisioning file that works.
 
+## Example Files
+The examples below are from working provisioning files.  They are provisioning a provider known as VPNBook.  This is a free provider which we used for testing purposes.  We make no recommendation or endorsement of their product or service.  If you do choose to use it make sure that you properly consider the possible security implications of it being a free service with a server located in northern Virginia.  Since it is a free service the passwords are changed frequently and it is likely that the passwords shown below are no longer current.
+
+### PPTP Connection
+PPTP is known to be insecure, but is still widely used.  There is a lot of information available in the internet describing why it is not secure and if it is used the limit of what it should be used for.
+
+    [provider_pptp]
+    Name = VPNBook test connection using pptp
+    Type = PPTP
+    Host = 198.7.62.204
+    Domain = us1.vpnbook.com
+    PPTP.User = vpnbook
+    PPTP.Password = WU3rubre
+    PPPD.RequirMPPE = yes      
