@@ -13,7 +13,7 @@ Note that /var/lib/connman-vpn is a directory owned by root, so to access it you
 The VPN provisioning editor is a simple text editor with a menu bar across the top. Each menu item will assist in creating a line in the provisioning file. Selecting an item from the menu will then open up some sort of dialog to prompt for information, and to the greatest extent possible each answer is validated to make sure that it is the right type. We recommend reading the Connman documentation for the layout and meaning of each item in the file if you want to delve into the weeds.  
 
 ### Creating a New Connection
-The good news is you probably won't need to do much or anything with most of the menu items.  There are some automated features (junior wizards) accessible from the menus in which will walk you through most of the steps in provisioning a connection.
+The good news is you probably won't need to do much or anything with most of the menu items.  There are some automated features (junior wizards) accessible from the menus which will walk you through most of the steps in provisioning a connection.
 
 The first menu category, **Global**, helps with editing the Global section of the file.  This section is actually optional, but is provided in case someone wants to use it to add the provisioning entries for that section.
 
