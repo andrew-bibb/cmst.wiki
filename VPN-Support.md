@@ -57,6 +57,8 @@ The examples below are from working provisioning files.  They are provisioning a
 ### PPTP Connection
 PPTP is known to be insecure, but is still widely used.  There is a lot of information available in the internet describing why it is not secure and if it is used the limit of what it should be used for.
 
+Connman and CMST will manage the connection, but you still need the programs installed to actually make the connection.  In Arch Linux you will need two packages: `ppp pptpclient`.  Other distributions will need the appropriate packages.  Once the packages are installed Connman will manage and configure the connection based on the entries in the provisioning file.  
+
     [provider_pptp]
     Name = VPNBook test connection using pptp
     Type = PPTP
@@ -65,3 +67,25 @@ PPTP is known to be insecure, but is still widely used.  There is a lot of infor
     PPTP.User = vpnbook
     PPTP.Password = WU3rubre
     PPPD.RequirMPPE = yes      
+
+In the example above the first five lines are generated from user responses when **Provider PPTP** is selected from the menu.  The remaining three lines you would need to add individually, either by typing directly into the editor, or by using the menu selections.
+
+### OpenVPN Connection 
+As mentioned above, Connman and CMST will only manage the connection, you still need the software needed to make the connection installed on your system.  For Arch Linux this is the package: `openvpn`.  Once that is installed, a provisioning file would look like this:
+
+    [provider_openvpn]
+    Type = OpenVPN
+    Name = VPNBook with OpenVPN
+    Host = 192.7.62.204
+    Domain = us1.vpnbook.com
+    OpenVPN.CACert = /home/andy/.local/share/cmst/openvpn/vpnbook-us1-tcp80/ca.crt
+    OpenVPN.Cert = /home/andy/.local/share/cmst/openvpn/vpnbook-us1-tcp80/client.crt
+    OpenVPN.Key = /home/andy/.local/share/cmst/openvpn/vpnbook-us1-tcp80/client.key
+    OpenVPN.ConfigFile = /home/andy/.local/share/cmst/openvpn/vpnbook-us1-tcp80/vpnbook-us1-tcp80.conf
+    OpenVPN.AuthUserPass = /home/andy/.local/share/cmst/openvpn/vpnbook-us1-tcp80/vpnbook-us1-tcp80.up
+
+If you were using **Provider OpenVPN** from the menu the first eight lines would be filled in from your responses to the program prompts.  The last two you would need to enter individually.  The OpenVPN.ConfigFile points to a text file which contains additional OpenVPN settings.  The last line points to a file containing the username and password.  
+
+The configuration above was actually created using the **Import Configuration** menu entry so only the first four needed to be answered directly, the remainder were automatically generated or generated in response to a yes/no question.
+
+OpenVPN has an option to require entry of username and passwords.  The option is --auth-user-pass, and if present without pointing to a user:pass file OpenVPN requires the input of the username and password from stdin.  This is not supported by either Connman nor by CMST. If usernames and passwords are required they must be provided in a file.  The **Import Configuration** function will scan the OpenVPN .opvn file looking for the --auth-user-pass option, and if found will prompt you to remove it.  The program will also prompt you to provide a user name and password.  If you choose to do so the entries will be saved in a file and the provisioning entry will automatically be added to the editor.  For example, the last line above. 
