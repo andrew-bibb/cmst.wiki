@@ -5,7 +5,7 @@ Connman has a separate daemon to manage VPN connections. This daemon will monito
 
 Connman also has an internal VPN Manager interface to create connections, but the provisioning file method provides more flexibility and it also appears to be more supported from the Connman end.  Because of that the internal VPN Manager interface is not used by CMST.
 
-## Create a new VPN connection.
+## The Provisioning Editor
 The VPN provisioning editor is considered an "Advanced" feature, so to access it you must select the "Advanced Controls" checkbox in the _Preferences_ tab.  Once checked the button to access the editor will appear at the**** bottom of the dialog.
 
 Note that /var/lib/connman-vpn is a directory owned by root, so to access it you must have privileges above those of a standard user. CMST has an internal root helper to allow editing in this directory, but to use it you must be a member of the proper group.  The groups are "network" which is used in Arch Linux and is the default, and "netdev" in Slackware.  Configuration files are provided for both distributions, but if your distribution requires a different group please open an issue on it and we'll add the files.
