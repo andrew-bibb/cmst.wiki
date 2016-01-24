@@ -15,7 +15,7 @@ The VPN provisioning editor is a simple text editor with a menu bar across the t
 ### Creating a New Connection
 The good news is you probably won't need to do much or anything with most of the menu items.  There are some automated features (junior wizards) accessible from the menus which will walk you through most of the steps in provisioning a connection.
 
-The first menu category, **Global**, helps with editing the Global section of the file.  This section is actually optional, but is provided in case someone wants to use it to add the provisioning entries for that section.
+The first menu category, **Global**, helps with editing the Global section of the file.  This section of the provisioning file is actually optional, the menu entries are provided in case someone wants to use them to add the [global] provisioning section.
 
 The remaining five items, **OpenConnect, OpenVPN, VPNC, L2TP, PPTP**, are used to provision the respective connection type.  The topmost item in each menu, **Provider**, will start prompting for all of the mandatory fields required for each type of connection.  You need to know the answers to them, we can't help with that, but once the prompts end all of the mandatory fields will be filled in.  If you make a mistake entering data the editor is just that, an editor, so it may be used to correct any input errors.  It is likely that you will need to provide one or two additional lines, and the remainder of the menu entries under each heading should help with entering this information.
 
