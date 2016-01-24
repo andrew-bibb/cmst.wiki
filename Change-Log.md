@@ -1,7 +1,31 @@
 **In Progress**
+- Added a VPN tab to the main controlbox.
+- Can connect and disconnect already provisioned VPN services from controlbox.
+- Check for screen size at startup and adjust the initial size to fit if working on a small screen.
+- SignalBar class removed and replaced with QProgressBar styled using QStyleSheets.
+- VPN Editor available to help create new VPN connections.
+- OpenVPN files in .opvn format can be imported and used to provision a VPN service.
 
+**2015.12.03**
+- CMST icon by Progandy was reworked and made cleaner by Hagabaka.
+- Added feature to run an external program automatically after a connect. The Advanced Controls checkbox must be checked to access this.
+- Expanded functionality of system tray icon menu to toggle power for technologies and to connect or disconnect wifi services.
+- System tray menu can be torn off and live in its own window on the desktop.
+- Internal icons can be colorized (color selector control on Preferences Tab).
+- Reworked internals to store text returned by Connman as is and only translate for display.
+- Fixed issue #118 (tray icon not visible in Plasma 5)
+- Fixed issue #119 (not starting when XDG_CURRENT_DESKTOP=kde is set and not actually running KDE).
+
+**2015.10.03**
 - Browser selections in Agent dialog improved and added xdg-open option (by Yaohan Chen).
-
+- -i (--icon-theme) command line option will now accept a theme name.
+- Theme icons not part of the standard Freedesktop.org icon naming specification (mainly wifi signal strengths) will be used if available.
+- Counter update rate in preferences upper limit changed from 600 seconds to 86400 seconds.
+- Minimize to tray when ESC is pressed (by kriesoff).
+- Restoring window size and geometry is now independent from the other settings.
+- Added -b command line option to bypass restoring window state if that option is set in Preferences.
+- Added -B command line option to bypass all startup options set in Preferences.
+- New CMST icon (by Progandy).
   
 **2015.03.01**
 
