@@ -28,7 +28,7 @@ Example: `Connection to corporate network using Cisco VPN`.
 **Host** - This is the IP address of the VPN server. If it is not available from your provider you'll need to go hunting.  If you have an .opvn file it might appear in there as an entry, or run a "whois" search for the provider domain.    
 Example: `1.2.3.4`
 
-**Domain** - The domain name for the VPN service.  This should be availabe from your provider.  For commercial or advertising supported providers it is likely on their website.    
+**Domain** - The domain name for the VPN service.  This should be available from your provider.  For commercial or advertising supported providers it is likely on their website.    
 Example: `corporate.com`
 
 **Networks** - Networks behind the VPN link can be defined in this field.  This is an optional field and may be left blank, or hit cancel in the dialog when it pops up.  If there is more than one network then separate them by a comma.  Format of the entry is network/netmask/gateway with gateway being optional.    
@@ -45,7 +45,7 @@ Two of the VPN connection types have additional mandatory fields that you will b
 **OpenVPN: --key** - The location of the local peer's private key.      
 
 ### Import an OpenVPN .opvn File
-The OpenVPN menu has one additional entry in the top section, **Import Configuration**.  If you were provided with an OpenVPN .opvn file and you wish to use it then select **Import Configurtion**.  These files are often available from commercial and advertising supported providers. Having one greatly simplifies provisioning a service.
+The OpenVPN menu has one additional entry in the top section, **Import Configuration**.  If you were provided with an OpenVPN .opvn file and you wish to use it then select **Import Configuration**.  These files are often available from commercial and advertising supported providers. Having one greatly simplifies provisioning a service.
 
 All the keys and certificates contained in the file will be extracted and saved, and the configuration options will also be extracted and saved.  The locations of these new files will be entered into the provisioning editor automatically.
 
