@@ -17,10 +17,35 @@ The good news is you probably won't need to do much or anything with most of the
 
 The first menu category, **Global**, helps with editing the Global section of the file.  This section is actually optional, but is provided if someone wants to include that section.
 
-The remaining five items, **OpenConnect, OpenVPN, VPNC, L2TP, PPTP**, are used to provision the respective connection type.  The topmost item in each menu, **Provider**, will start asking for all of the mandatory fields required for each type of connection.  You need to know the answers to them, we can't help with that, but once the prompts end all of the mandatory fields will be filled in.  If you make a mistake entering data the editor is just that, an editor, so it may be used to correct any input errors.  It is likely that you will need to provide one or two additional lines, and the remainder of the menu entries under each heading should help with entering this information.
+The remaining five items, **OpenConnect, OpenVPN, VPNC, L2TP, PPTP**, are used to provision the respective connection type.  The topmost item in each menu, **Provider**, will start prompting for all of the mandatory fields required for each type of connection.  You need to know the answers to them, we can't help with that, but once the prompts end all of the mandatory fields will be filled in.  If you make a mistake entering data the editor is just that, an editor, so it may be used to correct any input errors.  It is likely that you will need to provide one or two additional lines, and the remainder of the menu entries under each heading should help with entering this information.
+
+### Mandatory Fields
+The following fields are common across all connection types.  It would be best to have the answers in hand prior to starting.
+
+**Name** - This one is easy, you need to provide some sort of name to identify the connection.  What you put in this field is up to you.    
+Example: `Connection to corporate network using Cisco VPN`.
+
+**Host** - This is the IP address of the VPN server. If it is not available from your provider you'll need to go hunting.  If you have an .opvn file it might appear in there as an entry, or run a "whois" search for the provider domain.    
+Example: `1.2.3.4`
+
+**Domain** - The domain name for the VPN service.  This should be availabe from your provider.  For commercial or advertising supported providers it is likely on their website.    
+Example: =`corporate.com`
+
+**Networks** - Networks behind the VPN link can be defined in this field.  This is an optional field and may be left blank, or hit cancel in the dialog when it pops up.  If there is more than one network then separate them by a comma.  Format of the entry is network/netmask/gateway with gateway being optional.    
+Examples: `10.10.20.0/255.255.255.0/10.20.1.5,192.168.99.1/24,2001:db8::1/64`
+
+Two of the connection types have additional mandatory fields that will be prompted for when **Provider** is selected.
+
+**VPNC: IPSec ID** - This is your group username.
+
+**OpenVPN: --ca** - The location of the certificate authority file.
+
+**OpenVPN: --cert** - The location of the local peer's signed certificate.
+
+**OpenVPN: --key** - The location of the local peer's private key.      
 
 ### Import OpenVPN .opvn File
 The OpenVPN menu has one additional entry in the top section, **Import Configuration**.  If you were provided with an OpenVPN .opvn file and you wish to use it then select **Import Configurtion**.  All the keys and certificates contained in the file will be extracted and saved, and the configuration options will also be extracted and saved.  The locations of these new files will be entered into the provisioning editor automatically.
 
-With the import there are still questions which will be asked, and you will need to answer, but when it is done you should have a provisioning file that works.
+With the import you will still be prompted for and must provide answers to the **Name, Host, Domain** and **Network** questions as described above, but when the import is complete you should have a provisioning file that works.
 
