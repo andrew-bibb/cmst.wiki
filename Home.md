@@ -1,6 +1,9 @@
 # Welcome to the CMST Wiki!
 
 ## Announcements
+* 2016.01.26 - VPN Release    
+CMST can now connect and disconnect provisioned VPN services.  A VPN provisioning editor has been added to allow the creation and editing of VPN config files.  OpenVPN .opvn files can be imported with the proper entries made in a provisioning file.
+
 * 2015.10.03 - October Release    
 Mostly interface changes including the icon manager which will allow anyone to set any of the icons used in the program to custom values.  A new application icon (by Progandy), minimize to tray when ESC is pressed (by kriesoff, browser selections in Agent dialog improved and added xdg-open option (by Yaohan Chen).  
 
