@@ -1,5 +1,3 @@
-**Note: VPN support is currently only available in the master branch on GitHub.  It has not yet been packaged into a release**
-
 ## Overview
 Connman has a separate daemon to manage VPN connections. This daemon will monitor the directory /var/lib/connman-vpn for changes, additions or deletions of provisioning files. At startup and on every file change the daemon will create a standard Connman service from each provisioned VPN file.  CMST now has the ability to create and edit these provisioning files and to connect and disconnect the generated services.
 
