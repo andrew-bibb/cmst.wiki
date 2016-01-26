@@ -70,6 +70,8 @@ Connman and CMST will manage the connection, but you still need the programs ins
 
 In the example above the first five lines are generated from user responses when **Provider PPTP** is selected from the menu.  The remaining three lines you would need to add individually, either by typing directly into the editor, or by using the menu selections.
 
+CMST does register an agent with the daemon and this agent will pop up to ask you for missing information.  For PPTP connections the PPTP.User and PPTP.Password fields are optional in the provisioning file and if not provided the agent will pop up and prompt you for these when you try to make a connection.
+
 ### OpenVPN Connection 
 As mentioned above, Connman and CMST will only manage the connection, you still need the software needed to make the connection installed on your system.  For Arch Linux this is the package: `openvpn`.  Once that is installed, a provisioning file would look like this:
 
