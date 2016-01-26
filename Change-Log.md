@@ -1,4 +1,4 @@
-**In Progress**
+**2016.01.26**
 - Added a VPN tab to the main controlbox.
 - Can connect and disconnect already provisioned VPN services from controlbox.
 - Check for screen size at startup and adjust the initial size to fit if working on a small screen.
