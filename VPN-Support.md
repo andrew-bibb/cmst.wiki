@@ -1,5 +1,5 @@
 **NOTE 2016.02.07    
-There may be a problem using OpenVPN with Connman 1.31, I'm still looking into it.  OpenVPN seems to work fine in Connman 1.30. If you are using OpenVPN you may want to postpone upgrading Connman this is figured out.**
+There may be a problem using OpenVPN with Connman 1.31, I'm still looking into it.  OpenVPN seems to work fine in Connman 1.30. If you are using OpenVPN you may want to postpone upgrading Connman until this is figured out.**
 
 **Update: Think I found it.  If you are running Connman 1.31 you need to remove these lines from /usr/lib/systemd/system/connman-vpn.service:**    
 
