@@ -1,4 +1,4 @@
-This page describes how to set the application icons.  These are icons in the window bar, for desktop files and are  also used internally in several dialogs. If you wish to know how to change the icons used inside the program for buttons and the like please refer to [this page.](https://github.com/andrew-bibb/cmst/wiki/Icon-Themes)
+This page describes how to set the application icons.  These are icons in the window bar, for desktop files and are  also used internally in several dialogs. If you wish to know how to change the icons used inside the program for buttons and the like please refer to [this page.](https://github.com/andrew-bibb/cmst/wiki/Icons-and-Icon-Themes)
 
 ### Application Icon
 Because the application icon must be available outside the program (for instance from desktop files) it needs to be defined at build time and if it exists will be installed during the _make install_ phase. A full size range of icons are provided with CMST including a scalable (SVG) version.  These should be installed automatically during the _make install_ phase and no further action is required.
