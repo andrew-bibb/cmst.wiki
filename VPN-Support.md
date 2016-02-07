@@ -3,6 +3,7 @@ There may be a problem using OpenVPN with Connman 1.31, I'm still looking into i
 
 **Update: Think I found it.  If you are running Connman 1.31 you need to remove these lines from /usr/lib/systemd/system/connman-vpn.service:**    
 
+    CapabilityBoundingSet=CAP_KILL CAP_NET_ADMIN CAP_NET_BIND_SERVICE CAP_NET_RAW
     ProtectHome=read-only
     ProtectSystem=full   
 
