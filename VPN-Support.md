@@ -1,5 +1,12 @@
 **NOTE 2016.02.07    
-There may be a problem using OpenVPN with Connman 1.31, I'm still looking into it.  OpenVPN seems to work fine in Connman 1.30. If you are using OpenVPN you may want to postpone upgrading Connman this is figured out**
+There may be a problem using OpenVPN with Connman 1.31, I'm still looking into it.  OpenVPN seems to work fine in Connman 1.30. If you are using OpenVPN you may want to postpone upgrading Connman this is figured out.**
+
+**Update: Think I found it.  If you are running Connman 1.31 you need to remove these lines from /usr/lib/systemd/system/connman-vpn.service:**    
+
+    ProtectHome=read-only
+    ProtectSystem=full   
+
+**After the lines are removed and the file saved do a reboot.  I'm filing this upstream so hopefully will be fixed in a future release**
 ## Overview
 Connman has a separate daemon to manage VPN connections. This daemon will monitor the directory /var/lib/connman-vpn for changes, additions or deletions of provisioning files. At startup and on every file change the daemon will create a standard Connman service from each provisioned VPN file.  CMST now has the ability to create and edit these provisioning files and to connect and disconnect the generated services.
 
