@@ -1,13 +1,9 @@
 **NOTE 2016.02.07    
-There may be a problem using OpenVPN with Connman 1.31, I'm still looking into it.  OpenVPN seems to work fine in Connman 1.30. If you are using OpenVPN you may want to postpone upgrading Connman until this is figured out.**
+There may be a problem using OpenVPN with Connman 1.31.  OpenVPN appears to work fine in Connman 1.30.  If you are running Connman 1.31 you need to add `CAP_DAC_READ_SEARCH` to the CapabilityBoundingSet line in /usr/lib/systemd/system/connman-vpn.service:**    
 
-**Update: Think I found it.  If you are running Connman 1.31 you need to remove these lines from /usr/lib/systemd/system/connman-vpn.service:**    
+    CapabilityBoundingSet=CAP_KILL CAP_NET_ADMIN CAP_NET_BIND_SERVICE CAP_NET_RAW CAP_DAC_READ_SEARCH   
 
-    CapabilityBoundingSet=CAP_KILL CAP_NET_ADMIN CAP_NET_BIND_SERVICE CAP_NET_RAW
-    ProtectHome=read-only
-    ProtectSystem=full   
-
-**After the lines are removed and the file saved do a reboot.  I'm filing this upstream so hopefully will be fixed in a future release**
+**After the line is edited save the file and do a reboot (you could also stop, reload and start the connman-vpn daemon, but I think rebooting is easier).  I've been working with upstream and I believe this is a (maybe 'the') solution, but it has not been accepted yet.**
 ## Overview
 Connman has a separate daemon to manage VPN connections. This daemon will monitor the directory /var/lib/connman-vpn for changes, additions or deletions of provisioning files. At startup and on every file change the daemon will create a standard Connman service from each provisioned VPN file.  CMST now has the ability to create and edit these provisioning files and to connect and disconnect the generated services.
 
