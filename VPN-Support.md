@@ -3,7 +3,7 @@ There may be a problem using OpenVPN with Connman 1.31.  OpenVPN appears to work
 
     CapabilityBoundingSet=CAP_KILL CAP_NET_ADMIN CAP_NET_BIND_SERVICE CAP_NET_RAW CAP_DAC_READ_SEARCH   
 
-**After the line is edited save the file and do a reboot (you could also stop, reload and start the connman-vpn daemon, but I think rebooting is easier).  I've been working with upstream and I believe this is a (maybe 'the') solution, but it has not been accepted yet.**
+**After the line is edited save the file and do a reboot (you could also stop, reload and start the connman-vpn daemon, but I think rebooting is easier).  I've been working with upstream and I believe this is a (maybe 'the') solution, but it has not been accepted yet.  This may also be an Arch Linux packaging issue - only apply this fix if you experience the problem**
 ## Overview
 Connman has a separate daemon to manage VPN connections. This daemon will monitor the directory /var/lib/connman-vpn for changes, additions or deletions of provisioning files. At startup and on every file change the daemon will create a standard Connman service from each provisioned VPN file.  CMST now has the ability to create and edit these provisioning files and to connect and disconnect the generated services.
 
