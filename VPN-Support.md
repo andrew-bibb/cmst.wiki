@@ -1,9 +1,6 @@
-**NOTE 2016.02.07    
-There may be a problem using OpenVPN with Connman 1.31.  OpenVPN appears to work fine in Connman 1.30.  If you are running Connman 1.31 you need to add `CAP_DAC_READ_SEARCH` to the CapabilityBoundingSet line in /usr/lib/systemd/system/connman-vpn.service:**    
+**NOTE 2016.02.19 VPN Permissions    
+As of Connman version 1.31 the connman-vpn daemon has been limited to what it can do and where it can go.  Your certificate, key, config and user|pass files must be in locations world readable.  If you try to connect and the progress bar stops immediately you likely have permissions somewhere on the path to those files not readable.  In my Arch Linux installation I had to change the permissions on my home directory from 700 to 711 to make OpenVPN work with Connman version 1.31**
 
-    CapabilityBoundingSet=CAP_KILL CAP_NET_ADMIN CAP_NET_BIND_SERVICE CAP_NET_RAW CAP_DAC_READ_SEARCH   
-
-**After the line is edited save the file and do a reboot (you could also stop, reload and start the connman-vpn daemon, but I think rebooting is easier).  I've been working with upstream and I believe this is a (maybe 'the') solution, but it has not been accepted yet.  This may also be an Arch Linux packaging issue - only apply this fix if you experience the problem**
 ## Overview
 Connman has a separate daemon to manage VPN connections. This daemon will monitor the directory /var/lib/connman-vpn for changes, additions or deletions of provisioning files. At startup and on every file change the daemon will create a standard Connman service from each provisioned VPN file.  CMST now has the ability to create and edit these provisioning files and to connect and disconnect the generated services.
 
@@ -56,6 +53,8 @@ The OpenVPN menu has one additional entry in the top section, **Import Configura
 All the keys and certificates contained in the file will be extracted and saved, and the configuration options will also be extracted and saved.  The locations of these new files will be entered into the provisioning editor automatically.
 
 With the import you will still be prompted for and must provide answers to the **Name, Host, Domain** and **Network** questions as described above, but when the import is complete you should have a provisioning file that works.
+
+The Import feature will place the files in a directory inside ~/.local/share/cmst.  See the note at the top of the page about permissions, you may need to adjust the permissions so that the path to these files is world readable.
 
 ## Example Files
 The examples below are from working provisioning files.  They are provisioning a provider known as VPNBook.  This is a free provider which we used for testing purposes.  We make no recommendation or endorsement of their product or service.  If you do choose to use it make sure that you properly consider the possible security implications of putting your trust in a free service.  Since it is a free service the passwords are changed frequently and it is likely that the passwords shown below are no longer current.
