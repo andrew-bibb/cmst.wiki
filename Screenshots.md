@@ -3,7 +3,7 @@ This is main control to enable and disable Connman technologies.  The checkbox i
 
 The round button with the _i_ in the lower left corner is the primary method of delivering help for the program.  Ths Wiki and a man page exist, but the "What's This" help is where you should look first when you have a question about any control or area of the program.  Most every widget used has "What's This" text defined for it.
 
-![](https://cloud.githubusercontent.com/assets/6935544/6433029/c8f5428a-c032-11e4-8959-b7c2560d4c03.png)
+![](https://cloud.githubusercontent.com/assets/6935544/13554586/d6b3febe-e379-11e5-92d1-b66c9918c5ff.png)
 
 ### Details Tab
 This tab reports details about each service.  Connman will automatically provision services, but if you wish to tweak any of the settings determined by Connman the **Configuration** button in the lower right will open up dialogs to assist with that.
