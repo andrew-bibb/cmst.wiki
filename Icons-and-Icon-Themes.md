@@ -19,6 +19,11 @@ If you don't have an icon theme manager or for some reason you don't want to use
 
 Note that theme names are case sensitive, and Adwaita requires a capital A.
 
+### SVG (Only) Based Themes
+Certain themes only ship icons in the SVG format, for instance the Breeze icon theme.  By default processing of SVG format files is not supported in CMST.  The reason being is that it requires an additional QT package and we are trying to minimize the external dependencies of the program.
+
+If you wish to use an SVG based icon set you will need to add SVG support to QT.  The package for Arch Linux is qt5-svg.  Names for other distributions may vary.  All you need to do to process SVG icons is install the package.  Everything else will be handled internally by QT.    
+
 ### Icons Not Part Of The Freedesktop.org Icon Name Specification
 QT provides very good theme icon selection with an integral fallback mechanism.  In order to use the icon selection one must know the name of the icon you want in the theme.  This is not a problem with the official named icons, but is if you want to use non-standard icons which likely have different names from theme to theme. A good example for this program are WiFi signal strength icons which exist in most themes, but which are not part of the Freedesktop.org specification.
 
