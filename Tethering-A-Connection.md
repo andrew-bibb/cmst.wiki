@@ -1,6 +1,3 @@
-**Note:
-Connection tethering is not available in the current CMST release (2016.01.28).  Code for tethering is in the master branch on GitHub and will be included in the next release.**
-
 ## Overview
 Tethering will allow you to share your uplink (internet) connection with other devices.  Connman has the ability to tether Ethernet (wired), WiFi or Bluetooth connections, and CMST now has the ability to setup and manage the tether.
 
