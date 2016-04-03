@@ -1,3 +1,14 @@
+**2016.04.03**
+- Removed unnecessary calls to managerReacan from servicePropertyChanged slot.
+- Added nicknames for display to wired and hidden wifi connections.
+- Install application icons in all sizes and scalable.
+- Improvements to internal layouts.
+- Added appdata xml file.
+- Added ability to tether a technology.
+- Can reposition tabs in the main dialog.
+- Revise move before/after to only be active for and show services which can actually be moved.
+- Added three templates (EAP) to provisioning editor.
+
 **2016.01.26**
 - Added a VPN tab to the main controlbox.
 - Can connect and disconnect already provisioned VPN services from controlbox.
