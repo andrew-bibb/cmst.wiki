@@ -1,3 +1,39 @@
+**2018.01.06**
+- Counters disabled by default, changed command line option -c to enable.
+- Disabled tabs are now hidden from view.
+- Do not change the visible service in the details tab if a service property changes and the service still exists.
+- Properties editor fixed to allow an empty gateway field in IPv4 and IPv6 connections (issue #148a).
+- Revise and enhance the properties editor dialog.
+- In VPN editor OpenVPN.AskPass changed from yes/no to file selector.
+- Allow move before/after on connected VPN services (issue #167).
+- Offline mode pixmap label now a pushbutton.
+- Offline mode engaged now shown as airplane, disengaged shown as radio.
+
+**2017.09.1**
+- Removed padding hack (issue #166) from id buttons.
+- Allow configuration of VPN services from the Details tab.
+- Allow CMST to close from window decoration if not running in system tray (issue #169).
+- Fix appdata.xml install location (issue #176).
+- Fixed No Reply popup starting VPN from system tray menu (issue #175).
+- Technologies and Services splitter state retained (issue #173).
+- Fixed segfault with ipv4 and ipv6 fields in VPN details.
+
+**2017.03.18**
+- Added Keywords to .desktop files (PR from klausenbusk).
+- Fixed missing send destination in dbus policy file (PR from Klausenbusk).
+- Fixed segfault where system tray icon could be used uninitialized.
+- Disable vpn tab and vpn icon menu if we cannot connect to the connman-vpn daemon (issue #155).
+- Notifications use system theme icons if available (issue #157).
+- New local icon for wifi tab (wifi_tab_state_not_ready) used to address issue #157.
+- Modify cmst.pro for Fedora build (issue #160 and applied submitted patch).
+
+**2016.10.02**
+- New commandline option -n (--disable-vpn) to disable VPN support (issue #144).
+- Fixed showing error dialog when connect is selected from the tray icon (issue #143).
+- Provisioning editor and properties editor nameserver and timeserver fields will now accept domain names in addition to IPv4 and IPv6 addresses (issue #146).</li>
+- Added wifi rescan button to Wifi tab (issue #151).
+- Wifi rescan controls disabled during scans and if there is no powered Wifi technology found.
+
 **2016.04.03**
 - Removed unnecessary calls to managerReacan from servicePropertyChanged slot.
 - Added nicknames for display to wired and hidden wifi connections.
