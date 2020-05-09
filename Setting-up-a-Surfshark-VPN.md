@@ -37,6 +37,8 @@ The part between the word _remote_ and the number _1194_ is the domain name, you
 
 1. If you wish to enable a VPN kill switch for this and all other VPN services go to the **Preferences** tab in CMST.  In the Program Control box at the bottom left side of the tab page will be an entry for **Enable VPN Internet Kill Switch**.  Put a check in that box and the kill switch is enabled.
 
+1. You may remove all of the extracted and/or downloaded files from step #3. These particular copies are no longer needed. 
+
 ## Example Provisioning File
 This is an example of what the file should look like when you are done.  The exact values for each entry will need to match what you entered.
 
