@@ -1,8 +1,9 @@
 # Welcome to the CMST Wiki!
 
 ## Announcements
-* 2020.05.09 - VPN Internet Kill Switch Release
-There have been more than a few releases between 2016 and 2020, but no announcements to this page.  
+* 2020.05.09 - VPN Internet Kill Switch Release  
+There have been more than a few releases between 2016 and 2020, but no announcements to this page. Major features are bringing CMST up to date with the latest ConnMan release 1.38.  That release fixed many VPN issues and and expanded some VPN features, and CMST has added a few of its own also. A full change log of what has been added is here: https://github.com/andrew-bibb/cmst/wiki/Change-Log
+
 * 2016.01.26 - VPN Release    
 CMST can now connect and disconnect provisioned VPN services.  A VPN provisioning editor has been added to allow the creation and editing of VPN config files.  OpenVPN .opvn files can be imported with the proper entries made in a provisioning file.
 
