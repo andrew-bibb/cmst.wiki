@@ -13,7 +13,7 @@ This page will describe the process to setup a Surfshark VPN using CMST and Conn
 
 1. You now need to obtain the .opvn file.  This can be done one of two ways.  First is from the open browser tab from step #2.  From that page you should be able to search and download the file you need.  The second way is to download all of the configuration files (they will be in a single zip file) as described in the Surfshark OpenVPN using a terminal web page. That page says to use wget, curl also works.  Extract all the files or just the file you need for the connection from the downloaded zip file.
 
-1. Open the .opvn file with any text editor and make note of the line starts with the word _remote_.  For example:
+1. Open the .opvn file you plan to use to configure your connection with any text editor and make note of the line starts with the word _remote_.  For example:
 
               remote ca-mon.prod.surfshark.com 1194
 
