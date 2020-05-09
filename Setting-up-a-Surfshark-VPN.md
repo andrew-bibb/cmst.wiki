@@ -3,6 +3,7 @@ This page will describe the process to setup a Surfshark VPN using CMST and Conn
 
 ## Requirements
 * An active subscription to Surfshark
+* OpenVPN installed per the directions for your distribution.
 * Read and understand the information regarding the Surfshark Linux application: https://support.surfshark.com/hc/en-us/articles/360017418334
 * Read and understand the information regarding how to setup Surfshark OpenVPN using a terminal: https://support.surfshark.com/hc/en-us/articles/360011051133-How-to-set-up-OpenVPN-using-Linux-Terminal
 * We are going to be using the CMST internal root helper to create a file in _/var/lib/connman-vpn_ which is a directory owned by root. To use the root helper you must be a member of the proper group.  The groups are "network" which is used in Arch Linux and is the default, and "netdev" in Slackware.  Make sure you are a member of the network group appropriate for your distribution. 
