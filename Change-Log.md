@@ -1,5 +1,3 @@
-<b><center>Connman System Tray (CMST)</center></b>
-<b><center>Change Log</center></b>
 <b> 2020.05.09</b>
 <ul>
 <li>No longer extract key files from OpenVPN .opvn configurations.  Not needed.</li>
