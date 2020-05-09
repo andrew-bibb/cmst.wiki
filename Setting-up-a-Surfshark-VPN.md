@@ -6,7 +6,7 @@ This page will describe the process to setup a Surfshark VPN using CMST and Conn
 * Read and understand the information regarding the Surfshark Linux application: https://support.surfshark.com/hc/en-us/articles/360017418334
 * Read and understand the information regarding how to setup Surfshark OpenVPN using a terminal: https://support.surfshark.com/hc/en-us/articles/360011051133-How-to-set-up-OpenVPN-using-Linux-Terminal
 
-## Obtain the pieces
+## Obtain the Pieces
 1. To configure the ConnMan provisioning file you will need the IP address of the VPN server you wish to connect to. This can be difficult (but not impossible) to find with standard "whois" searches.  The easiest way is to actually install the Surfshark Linux application and run that.  The application is for Debian and Ubuntu distributions, but it is available for Arch Linux in the AUR.  It may be available for others as well. When you make a connection the IP address of the server you chose will be output to the terminal window.  Make a note of that IP address and also the server location and protocol you chose (UDP or TCP).  You may now disconnect from the Linux application (type: **surfshark-vpn down**) 
 
 1. To connect to Surfshark via OpenVPN you will need a username and password.  These are not the username and password you use for access to your account on Surfshark. From the manual connection guide linked above (Surfshark OpenVPN using a terminal) there should be a red button at the bottom of the page saying **Generate new credentials**.  Click that and you should be taken to your account on Surfshark and the new credentials are displayed at the bottom of that page.  Keep this page open in a browser tab.
@@ -19,7 +19,7 @@ This page will describe the process to setup a Surfshark VPN using CMST and Conn
 
 The part between the word _remote_ and the number _1194_ is the domain name, you'll need this later.  Once you've made note of the domain name you may close the file and the editor.
 
-## Create the Provisioning file
+## Create the Provisioning File
 5. From CMST make sure **Advanced Controls** is checked in the **Preferences** tab.
 
 1. Click **VPN Editor** at the bottom of the CMST window.
