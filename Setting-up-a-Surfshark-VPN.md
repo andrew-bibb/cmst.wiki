@@ -43,4 +43,4 @@ This is an example of what the file should look like when you are done.  The exa
     OpenVPN.AuthUserPass = /home/andy/.local/share/cmst/openvpn/us-bos/us-bos.up
 
 ## Final Step (Optional)
-If you wish to enable a VPN kill switch for this and all other VPN services go to the **Preferences** tab in CMST.  In the Program Control box at the bottom left side of the tab will be an entry for **Enable VPN Internet Kill Switch**.  Put a check in that box and the kill switch is enabled.
+If you wish to enable a VPN kill switch for this and all other VPN services go to the **Preferences** tab in CMST.  In the Program Control box at the bottom left side of the tab page will be an entry for **Enable VPN Internet Kill Switch**.  Put a check in that box and the kill switch is enabled.
