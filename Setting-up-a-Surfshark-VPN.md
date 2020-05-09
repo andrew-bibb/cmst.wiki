@@ -5,6 +5,7 @@ This page will describe the process to setup a Surfshark VPN using CMST and Conn
 * An active subscription to Surfshark
 * Read and understand the information regarding the Surfshark Linux application: https://support.surfshark.com/hc/en-us/articles/360017418334
 * Read and understand the information regarding how to setup Surfshark OpenVPN using a terminal: https://support.surfshark.com/hc/en-us/articles/360011051133-How-to-set-up-OpenVPN-using-Linux-Terminal
+* We are going to be using the CMST internal root helper to create a file in _/var/lib/connman-vpn_ which is a directory owned by root. To use the root helper you must be a member of the proper group.  The groups are "network" which is used in Arch Linux and is the default, and "netdev" in Slackware.  Make sure you are a member of the network group appropriate for your distribution. 
 
 ## Obtain the Pieces
 1. To configure the ConnMan provisioning file you will need the IP address of the VPN server you wish to connect to. This can be difficult (but not impossible) to find with standard "whois" searches.  The easiest way is to actually install the Surfshark Linux application and run that.  The application is for Debian and Ubuntu distributions, but it is available for Arch Linux in the AUR.  It may be available for others as well. When you make a connection the IP address of the server you chose will be output to the terminal window.  Make a note of that IP address and also the server location and protocol you chose (UDP or TCP).  You may now disconnect from the Linux application (type: **surfshark-vpn down**) 
@@ -22,8 +23,6 @@ The part between the word _remote_ and the number _1194_ is the domain name, you
 ## Create the Provisioning File
 5. From CMST make sure **Advanced Controls** is checked in the **Preferences** tab.
 
-1. We are going to be using the CMST internal root helper to create a file in _/var/lib/connman-vpn_ which is a directory owned by root. To use the root helper you must be a member of the proper group.  The groups are "network" which is used in Arch Linux and is the default, and "netdev" in Slackware.  Make sure you are a member of the network group appropriate for your distribution. 
-
 1. Click **VPN Editor** at the bottom of the CMST window.
 
 1. Select **OpenVPN** then **Import Configuration**. This will start the wizard.
@@ -33,7 +32,7 @@ The part between the word _remote_ and the number _1194_ is the domain name, you
 1. The provisioning file should now be complete.  Click **Save** in the bottom of the window and the new VPN service should show up in the various CMST windows.  
   
 ## Final Steps (Optional)
-11. If you wish to have this new service **Autoconnect** do that from the **Details** tab using the **Configuration** button in the lower right of that tab page.  Make sure the the service shown in the box at the top of the **Details** tab is the new VPN service.
+10. If you wish to have this new service **Autoconnect** do that from the **Details** tab using the **Configuration** button in the lower right of that tab page.  Make sure the the service shown in the box at the top of the **Details** tab is the new VPN service.
 
 1. If you wish to enable a VPN kill switch for this and all other VPN services go to the **Preferences** tab in CMST.  In the Program Control box at the bottom left side of the tab page will be an entry for **Enable VPN Internet Kill Switch**.  Put a check in that box and the kill switch is enabled.
 
