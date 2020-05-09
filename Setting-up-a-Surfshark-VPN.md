@@ -30,8 +30,13 @@ The part between the word _remote_ and the number _1194_ is the domain name, you
 
 1. The wizard will then prompt you to fill in the name you want for the new service (your choice of a name), the IP address you made note of in step #1, the domain name (step #4), networks entry is optional and may be left blank.  Next will be a file dialog to select the .opvn file. Use this dialog to select the file you want.  You should now have a dialog asking if you want to remove the **auth-user-pass** entry, answer **yes**. You will then be asked if you wish to create a **user:password** file for the connection, answer **yes**. The next two dialogs will ask for the user name and password.  Enter the values from your open browser tab from step #2 above. Cut and paste is recommended as each is a long string of random numbers and digits.
 
-1. The provisioning file should now be complete.  Click **Save** in the bottom of the window and the new VPN service should show up in the various CMST windows. If you wish to have this service **Autoconnect** do that from the **Details** tab using the **Configuration** button in the lower right.  Make sure the the service shown in the box at the top of the **Details** tab is the new VPN service.  
+1. The provisioning file should now be complete.  Click **Save** in the bottom of the window and the new VPN service should show up in the various CMST windows.  
   
+## Final Steps (Optional)
+11. If you wish to have this new service **Autoconnect** do that from the **Details** tab using the **Configuration** button in the lower right.  Make sure the the service shown in the box at the top of the **Details** tab is the new VPN service.
+
+1. If you wish to enable a VPN kill switch for this and all other VPN services go to the **Preferences** tab in CMST.  In the Program Control box at the bottom left side of the tab page will be an entry for **Enable VPN Internet Kill Switch**.  Put a check in that box and the kill switch is enabled.
+
 ## Example Provisioning File
 This is an example of what the file should look like when you are done.  The exact values for each entry will need to match what you entered.
 
@@ -43,6 +48,3 @@ This is an example of what the file should look like when you are done.  The exa
     Networks = 
     OpenVPN.ConfigFile = /home/andy/.local/share/cmst/openvpn/ca-mon/ca-mon.conf
     OpenVPN.AuthUserPass = /home/andy/.local/share/cmst/openvpn/us-bos/us-bos.up
-
-## Final Step (Optional)
-If you wish to enable a VPN kill switch for this and all other VPN services go to the **Preferences** tab in CMST.  In the Program Control box at the bottom left side of the tab page will be an entry for **Enable VPN Internet Kill Switch**.  Put a check in that box and the kill switch is enabled.
