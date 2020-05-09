@@ -33,7 +33,7 @@ The part between the word _remote_ and the number _1194_ is the domain name, you
 1. The provisioning file should now be complete.  Click **Save** in the bottom of the window and the new VPN service should show up in the various CMST windows.  
   
 ## Final Steps (Optional)
-11. If you wish to have this new service **Autoconnect** do that from the **Details** tab using the **Configuration** button in the lower right.  Make sure the the service shown in the box at the top of the **Details** tab is the new VPN service.
+11. If you wish to have this new service **Autoconnect** do that from the **Details** tab using the **Configuration** button in the lower right of that tab page.  Make sure the the service shown in the box at the top of the **Details** tab is the new VPN service.
 
 1. If you wish to enable a VPN kill switch for this and all other VPN services go to the **Preferences** tab in CMST.  In the Program Control box at the bottom left side of the tab page will be an entry for **Enable VPN Internet Kill Switch**.  Put a check in that box and the kill switch is enabled.
 
