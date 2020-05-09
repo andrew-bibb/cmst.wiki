@@ -166,7 +166,7 @@
 </ul>
 <b>2014.10.15</b>
 <ul>
-<li>Connect, Disconnect, and Remove buttons in the Wifi tab are disabled if no Wifi services are available.<li>
+<li>Connect, Disconnect, and Remove buttons in the Wifi tab are disabled if no Wifi services are available.</li>
 <li>If only one WiFi service exists it is no longer necessary to select it first before pressing the Connect button.</li>
 <li>If only one WiFi service is connected it is no longer necessary to select it first before pressing the Disconnect button.</li>
 <li>Single instance code now checked using a local socket, not shared memory.</li>
