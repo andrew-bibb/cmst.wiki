@@ -1,6 +1,8 @@
 # Welcome to the CMST Wiki!
 
 ## Announcements
+* 2020.05.09 - VPN Internet Kill Switch Release
+There have been more than a few releases between 2016 and 2020, but no announcements to this page.  
 * 2016.01.26 - VPN Release    
 CMST can now connect and disconnect provisioned VPN services.  A VPN provisioning editor has been added to allow the creation and editing of VPN config files.  OpenVPN .opvn files can be imported with the proper entries made in a provisioning file.
 
