@@ -1,5 +1,5 @@
 ## Overview
-This page will describe the process to setup a Surfshark VPN using CMST and ConnMan.  We make no endorsements or recommendations about this service. It happens to be the one I use so I know how to set it up.  The process for other VPN services may be similar to varying degrees. 
+This page will describe the process to setup a Surfshark VPN using CMST and ConnMan.  We make no endorsements or recommendations about this service. It happens to be the VPN I use so I know how to set it up.  The process for other VPN services may be similar to varying degrees. 
 
 ## Requirements
 * An active subscription to Surfshark
