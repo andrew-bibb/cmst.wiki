@@ -22,7 +22,7 @@ The part between the word _remote_ and the number _1194_ is the domain name, you
 ## Create the Provisioning File
 5. From CMST make sure **Advanced Controls** is checked in the **Preferences** tab.
 
-1. We are going to be using the CMST internal root helper to create a file in _/var/lib/connman-vpn_ which is a directory owned by root. CMST has an internal root helper to allow editing in this directory, but to use it you must be a member of the proper group.  The groups are "network" which is used in Arch Linux and is the default, and "netdev" in Slackware.  Make sure you are a member of the network group appropriate for your distribution. 
+1. We are going to be using the CMST internal root helper to create a file in _/var/lib/connman-vpn_ which is a directory owned by root. To use the root helper you must be a member of the proper group.  The groups are "network" which is used in Arch Linux and is the default, and "netdev" in Slackware.  Make sure you are a member of the network group appropriate for your distribution. 
 
 1. Click **VPN Editor** at the bottom of the CMST window.
 
