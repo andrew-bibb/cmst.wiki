@@ -89,7 +89,7 @@
 </ul>
 <b>2016.04.03</b>
 <ul>
-<li>Removed unnecessary calls to managerReacan from servicePropertyChanged slot.<li>
+<li>Removed unnecessary calls to managerReacan from servicePropertyChanged slot.</li>
 <li>Added nicknames for display to wired and hidden wifi connections.</li>
 <li>Install application icons in all sizes and scalable.</li>
 <li>Improvements to internal layouts.</li>
