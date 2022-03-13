@@ -45,7 +45,7 @@ This is an example of what the file should look like when you are done.  The exa
     [provider_openvpn]
     Type = OpenVPN
     Name = SurfShark-Montreal
-    Host = 198.8.85.4
+    Host = 198.8.85.0/24
     Domain = ca-mon.prod.surfshark.com
     Networks = 
     OpenVPN.ConfigFile = /home/andy/.local/share/cmst/openvpn/ca-mon/ca-mon.conf
