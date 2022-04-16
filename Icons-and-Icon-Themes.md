@@ -1,6 +1,6 @@
 This page describes how to set, define and change icons and images used internally to the program. If you wish to know how to change the Application icon (window bar and desktop files)  please refer to [this page.](https://github.com/andrew-bibb/cmst/wiki/Application-Icon)
 
-CMST uses icons from the _Awoken_ theme for default icons.  It is also possible to use icons from an installed icon theme instead.  Even if there is no icon theme manager installed on your computer it is still possible to specify an icon theme.  This theme will be used provided it is present on your system.
+CMST uses icons from the _Awoken_ theme for default icons.  It is also possible to use icons from an installed icon theme instead.  Even if there is no icon theme manager installed on your computer it is still possible to specify an icon theme.  The theme you specify will be used provided it is present on your system.
 
 ### Colorizing Internal Icons
 
@@ -17,7 +17,9 @@ If you don't have an icon theme manager or for some reason you don't want to use
 
     cmst -i Adwaita  
 
-Note that theme names are case sensitive, and Adwaita requires a capital A.
+Note 1: Theme names are case sensitive, and Adwaita requires a capital A.
+
+Note 2: Icon themes other than the official built in Awoken one may not display completely correct.  
 
 ### SVG (Only) Based Themes
 Certain themes only ship icons in the SVG format, for instance the Breeze icon theme.  By default processing of SVG format files is not supported in CMST.  The reason being is that it requires an additional QT package and we are trying to minimize the external dependencies of the program.
@@ -49,4 +51,4 @@ If the **-i (--icon-theme)** command line switch or the **preferences** settings
 
 1. Hard coded internal (Awoken) icon.
 
-It is not required that all entries shown above be present for each icon.  For instance we do not supply theme names for icons that have a Freedesktop.org name.  There is nothing stopping you from doing so, but as shipped we have structured the file to prefer the official Freedesktop.org name over a theme name.  
+It is not required that all entries shown above be present for each icon.  For instance we do not supply theme names for icons that have a Freedesktop.org name.  There is nothing stopping you from doing so, but as shipped we have structured the file to prefer the official Freedesktop.org name over a theme name. 
