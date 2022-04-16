@@ -41,9 +41,9 @@ If the **-i (--icon-theme)** command line switch or **preferences** setting is n
 
 If the **-i (--icon-theme)** command line switch or the **preferences** settings are used then icons are searched in the following order until one is found:
 
-1. Theme name. 
-
 1. Freedesktop.org name.
+
+1. Theme name.
 
 1. Resource location as specified in the  `cmst.icon` file.
 
