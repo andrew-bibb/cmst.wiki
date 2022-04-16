@@ -31,7 +31,7 @@ QT provides very good theme icon selection with an integral fallback mechanism. 
 
 To work around this we provide an icon definition file located in the user's home directory.  This file is meant to be edited and by doing so you may change any icon displayed in the program.  The file is heavily commented describing the layout and what each entry means.  
 
-The icon definition file ships with definitions for the _Awoken_ and _oxygen_ themes plus derivatives of each.  If you are using a theme and the icon you want has a different name simply add it to the list (comma separated) for the theme icons in the icon definition file. Alternatively you can have multiple theme icon = lines in the file and if well commented this can make human reading of the file easier.  The icon definition file is located at:
+The icon definition file ships with definitions for the _Awoken_ and _oxygen_ themes plus derivatives of each.  If you are using a theme and the icon you want has a different name simply add it to the list (comma separated) for the theme icons in the icon definition file. Alternatively you can have multiple **theme_names =** lines in the file and if well commented this can make human reading of the file easier.  The icon definition file is located at:
 
     ~/.config/cmst/cmst.icon
 
